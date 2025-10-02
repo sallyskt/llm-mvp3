@@ -1,0 +1,11 @@
+{
+    "dependencies": [
+        "."
+    ],
+    "graphs": {
+        "main_agent": "./src/graph.py:graph",
+        "adaptive_rag": "./src/adaptive_rag.py:adaptive_rag_graph",
+        "self_rag": "./src/self_rag.py:self_rag_graph",
+        "corrective_rag": "./src/corrective_rag.py:corrective_rag_graph"
+    }
+}
